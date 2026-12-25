@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>ARBAB X AYYAN FAKE NUMBER STORE</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#080808;color:#fff;min-height:100vh}
+header{text-align:center;padding:32px 15px;background:linear-gradient(135deg,#171717,#302000);border-bottom:2px solid #d4af37}
+header h1{color:#f5d76e;font-size:clamp(24px,5vw,36px);letter-spacing:1px}
+header h2{color:#fff;font-size:20px;margin-top:8px}
+header p{color:#ddd;margin-top:10px}
+.channel{display:inline-block;margin-top:20px;background:#087f43;color:#fff;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold}
+.section-title{text-align:center;color:#f5d76e;margin:28px 0 20px;font-size:23px}
+.container{width:92%;max-width:1050px;margin:0 auto 35px;display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:17px}
+.card{background:#171717;border:1px solid #806400;border-radius:14px;padding:21px;text-align:center;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#f5d76e}
+.flag{font-size:43px}
+.card h3{margin:12px 0;font-size:19px}
+.price{color:#f5d76e;font-size:23px;font-weight:bold;margin:12px}
+.buy{display:block;background:#d4a900;color:#080808;padding:12px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
+.buy:hover{background:#ffdf42}
+.soon{color:#bbb;border:1px solid #555;padding:10px;border-radius:8px;margin-top:15px;font-weight:bold}
+footer{background:#151515;text-align:center;padding:26px 12px;border-top:1px solid #806400}
+footer h2{color:#f5d76e;margin-bottom:12px}
+footer p{margin:9px;color:#bbb}
+footer a{color:#f5d76e;text-decoration:none;font-weight:bold}
+.note{font-size:12px;color:#888;max-width:700px;margin:15px auto 0;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+  <h1>👑 ARBAB X AYYAN</h1>
+  <h2>FAKE NUMBER STORE</h2>
+  <p>Welcome to our number store</p>
+  <a class="channel" href="https://whatsapp.com/channel/0029VbEUva04o7qGP0KI832F" target="_blank" rel="noopener">JOIN MY WHATSAPP CHANNEL</a>
+</header>
+
+<h2 class="section-title">🌍 AVAILABLE COUNTRIES</h2>
+<main class="container" id="products"></main>
+
+<footer>
+  <h2>ARBAB X AYYAN STORE</h2>
+  <p>For orders and information, contact us</p>
+  <a href="https://wa.me/639515028170" target="_blank" rel="noopener">📲 CONTACT ADMIN ON WHATSAPP</a>
+  <p>© 2026 ARBAB X AYYAN. All Rights Reserved.</p>
+  <p class="note">Prices are shown as provided by the store owner; currency is not specified. Number availability is confirmed by the seller through WhatsApp. Use only legitimate virtual-number services and follow the relevant platforms' terms.</p>
+</footer>
+
+<script>
+const whatsapp = "639515028170";
+const countries = [
+  {flag:"🇵🇰",name:"Pakistan",price:380},
+  {flag:"🇺🇸",name:"USA",price:250},
+  {flag:"🇩🇪",name:"Germany",price:350},
+  {flag:"🇸🇦",name:"Saudi Arabia",price:360},
+  {flag:"🇵🇭",name:"Philippines",price:250},
+  {flag:"🇮🇩",name:"Indonesia",price:200},
+  {flag:"🇧🇩",name:"Bangladesh",price:400},
+  {flag:"🇹🇭",name:"Thailand",price:300},
+  {flag:"🇦🇫",name:"Afghanistan",price:350},
+  {flag:"🇮🇳",name:"India",price:350},
+  {flag:"🇨🇴",name:"Colombia",price:250}
+];
+const comingSoon = [
+  {flag:"🇬🇧",name:"United Kingdom"},
+  {flag:"🇨🇦",name:"Canada"},
+  {flag:"🇫🇷",name:"France"},
+  {flag:"🇮🇹",name:"Italy"},
+  {flag:"🇪🇸",name:"Spain"},
+  {flag:"🇦🇺",name:"Australia"}
+];
+const container = document.getElementById("products");
+countries.forEach(country => {
+  const message = `Hello ARBAB X AYYAN STORE! I want to enquire about a ${country.name} number. Listed price: ${country.price}. Please confirm availability and currency.`;
+  const card = document.createElement("section");
+  card.className = "card";
+  card.innerHTML = `<div class="flag">${country.flag}</div>
+    <h3>${country.name}</h3>
+    <div class="price">${country.price}</div>
+    <a class="buy" target="_blank" rel="noopener">BUY NOW</a>`;
+  card.querySelector("a").href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`;
+  container.appendChild(card);
+});
+comingSoon.forEach(country => {
+  const card = document.createElement("section");
+  card.className = "card";
+  card.innerHTML = `<div class="flag">${country.flag}</div>
+    <h3>${country.name}</h3>
+    <div class="soon">COMING SOON</div>`;
+  container.appendChild(card);
+});
+</script>
+</body>
+</html>
